@@ -1,0 +1,18 @@
+# Data: scraped pages, databases, embeddings, indexes
+data/
+*.db
+*.sqlite
+*.duckdb
+*.faiss
+*.npy
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Secrets and OS files
+.env
+.DS_Store
