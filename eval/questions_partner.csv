@@ -1,0 +1,11 @@
+q_id,question,relevant_doc_ids,author,split
+partner-01,"What temperature should the oven be set to for the Classic New York Cheesecake, and does it require a water bath?",wikibooks:28941,Partner team,partner
+partner-02,Which dessert recipes in the collection use both brown butter and sea salt?,wikibooks:452001,Partner team,partner
+partner-03,"I want to make a batch of brownies or chocolate bars, but I am allergic to tree nuts and peanuts. Which recipes can I safely make?",wikibooks:110592;wikibooks:112331;wikibooks:39507;wikibooks:439225;wikibooks:451698;wikibooks:451733;wikibooks:64933,Partner team,partner
+partner-04,Give me three vegan dessert options from the cookbook that do not rely on coconut milk.,wikibooks:110133;wikibooks:162460;wikibooks:19759;wikibooks:28497;wikibooks:294685;wikibooks:298889;wikibooks:32868;wikibooks:32897;wikibooks:36708;wikibooks:413817;wikibooks:425077,Partner team,partner
+partner-05,What dessert options use orchard fruit and have a crumbly oat topping?,,Partner team,partner
+partner-06,What is the ratio of sugar to flour between the shortbread cookie recipe and the sugar cookie recipe?,wikibooks:129695;wikibooks:26548,Partner team,partner
+partner-07,"What chilled desserts can I make if I don't have an oven, a stove, or an ice cream maker?",wikibooks:199327;wikibooks:112389;wikibooks:79899;wikibooks:283011;wikibooks:95584;wikibooks:47324,Partner team,partner
+partner-08,I need a dessert I can prep and finish in under 30 minutes total. What are my best options?,wikibooks:112259;wikibooks:159964;wikibooks:169065;wikibooks:179390;wikibooks:18884;wikibooks:244554;wikibooks:254298;wikibooks:26548;wikibooks:283011;wikibooks:368259;wikibooks:38872;wikibooks:425079;wikibooks:42807;wikibooks:451738;wikibooks:451966;wikibooks:451969;wikibooks:455204;wikibooks:455319;wikibooks:468333;wikibooks:470848;wikibooks:62476;wikibooks:62606;wikibooks:62625;wikibooks:62682;wikibooks:62749;wikibooks:62750;wikibooks:71848;wikibooks:97975,Partner team,partner
+partner-09,Are there any banana bread recipes that don't use baking soda or baking powder?,,Partner team,partner
+partner-10,Give me the recipe for Gordon Ramsay's Sticky Toffee Pudding.,wikibooks:447881;wikibooks:447882,Partner team,partner
