@@ -14,5 +14,5 @@ venv/
 .ipynb_checkpoints/
 
 # Secrets and OS files
-.env
+.env*
 .DS_Store
