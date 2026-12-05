@@ -1,0 +1,8 @@
+# Python 3.10 or newer. Install with:  pip install -r requirements.txt
+requests>=2.31            # download recipes (Wikibooks API) and call the LLM endpoint
+beautifulsoup4>=4.12      # parse recipe HTML
+duckdb>=1.1               # the database (data/rag.duckdb)
+numpy>=1.26               # vectors and the brute-force search baseline
+sentence-transformers>=3.0   # embedding model all-MiniLM-L6-v2 (installs PyTorch)
+faiss-cpu>=1.8            # vector indexes: flat, HNSW, IVF
+matplotlib>=3.8           # speed-vs-accuracy chart in compare.py
