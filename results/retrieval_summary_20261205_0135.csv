@@ -1,0 +1,4 @@
+config,index,split,n,ms_per_query,mrr,recall@1,hit@1,recall@3,hit@3,recall@5,hit@5,recall@10,hit@10
+section-v1,hnsw,own,25,0.12,0.7,0.244,0.6,0.502,0.8,0.557,0.84,0.607,0.84
+section-v1,hnsw,partner,8,0.12,0.603,0.261,0.5,0.511,0.625,0.544,0.75,0.587,0.75
+section-v1,hnsw,all,33,0.12,0.677,0.248,0.576,0.504,0.758,0.554,0.818,0.602,0.818
